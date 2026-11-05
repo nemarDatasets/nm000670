@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Caracuel, Manuel Muñoz": {},
+    "Ruíz-Martínez, Francisco J.": {},
+    "Domenico, Dalila Di": {},
+    "Muñoz, Vanesa": {},
+    "Brigadoi, Sabrina": {},
+    "Gómez, Carlos M.": {
+      "orcid": "0000-0001-6399-5066",
+      "affiliations": [
+        {
+          "name": "Human Psychobiology Laboratory Experimental Psychology Department University of Sevilla  Sevilla Spain"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.12980765.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000670",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000670",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1113/ep089125",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "321 MB (32 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Raw fNIRS recordings from 31 participants in a study of the systemic psychophysiological response to auditory stimuli. The original release also includes BIOPAC and EEG recordings. This copy contains continuous-wave fNIRS intensity data (760 and 850 nm) converted to BIDS-NIRS in SNIRF format, with stimulus events.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm). Homer .nirs files were converted to SNIRF 1.1 with raw continuous-wave intensity, probe positions and stimulus onsets. No filtering, resampling or cropping was applied. All converted files were checked by re-reading them and opening them with MNE-Python.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "psychophysiology"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "c25d1ce9fa9990438da26ce57e5153b7c8d6217ff9cbd98316e0c55803cf8f32"
+}
