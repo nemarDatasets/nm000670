@@ -1,0 +1,33 @@
+{
+  "Name": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Caracuel, Manuel Muñoz",
+    "Ruíz-Martínez, Francisco J.",
+    "Domenico, Dalila Di",
+    "Muñoz, Vanesa",
+    "Brigadoi, Sabrina",
+    "Gómez, Carlos M."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.12980765.v3",
+    "https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "18aefc6924",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.12980765.v3",
+      "URL": "https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
