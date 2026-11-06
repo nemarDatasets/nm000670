@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/figshare_12980765/ unchanged (4 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)" (was "RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (4 files, 6,943,115,731 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 18aefc6924, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

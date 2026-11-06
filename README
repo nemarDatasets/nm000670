@@ -1,4 +1,4 @@
-# RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)
+# fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -53,8 +53,9 @@ Raw data from fNIRS, BIOPAC and EEG recordings of the study "Systemic psychophys
 
 - no associated paper identified.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/figshare_12980765/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
