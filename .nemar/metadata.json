@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)",
+  "description": "This dataset contains raw fNIRS recordings from 31 adult participants exposed to auditory stimuli, collected as part of a study of the systemic psychophysiological response to auditory stimulation. The original release also includes BIOPAC physiology and EEG recordings. This copy converts the fNIRS data (continuous-wave intensity at 760 and 850 nm) to BIDS-NIRS in SNIRF format, with about 19.9 hours of recording in total and more than 30,000 stimulus events.",
+  "methods_description": "fNIRS data were recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave intensity), alongside BIOPAC physiology and EEG. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Caracuel, Manuel Muñoz": {},
     "Ruíz-Martínez, Francisco J.": {},
@@ -16,6 +21,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "psychophysiology"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.12980765.v3",
@@ -38,43 +65,24 @@
       "relation_type": "References"
     }
   ],
-  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "321 MB (32 files)"
+    "6.78 GB (36 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Raw fNIRS recordings from 31 participants in a study of the systemic psychophysiological response to auditory stimuli. The original release also includes BIOPAC and EEG recordings. This copy contains continuous-wave fNIRS intensity data (760 and 850 nm) converted to BIDS-NIRS in SNIRF format, with stimulus events.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm). Homer .nirs files were converted to SNIRF 1.1 with raw continuous-wave intensity, probe positions and stimulus onsets. No filtering, resampling or cropping was applied. All converted files were checked by re-reading them and opening them with MNE-Python.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "auditory stimulation"
-    },
-    {
-      "term": "psychophysiology"
-    },
-    {
-      "term": "BIDS-NIRS"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "c25d1ce9fa9990438da26ce57e5153b7c8d6217ff9cbd98316e0c55803cf8f32"
+  "source_hash": "888db14a588ab9274b0895c5181d85425772bc806dacbabb9b7d215fd287f0ad"
 }
