@@ -1,0 +1,69 @@
+{
+ "nm": "nm000670",
+ "written_utc": "2026-11-08T16:59:04Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000670",
+  "branch": "main",
+  "sha": "ea92027cbb5c32b60629d91a66a1c79a53b22a06",
+  "commit_date": "2026-11-06T03:12:12+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:44:10Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.12980765.v3",
+  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.12980765.v3",
+  "indexed_text": "text/nm000670__9.txt",
+  "kind": "repository-record",
+  "first_author": "Caracuel, Manuel Muñoz",
+  "year": 2020,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000670.txt",
+  "meta": "text/nm000670.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record of the raw fNIRS/BIOPAC/EEG data of 'Systemic psychophysiological response to auditory stimuli' (article not fetched)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.12980765.v3",
+    "quote": "Raw data from fNIRS, BIOPAC and EEG recordings of the study",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.12980765.v3 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.12980765.v3; record > description (Abstract), paragraph 4 of text/nm000670__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Caracuel MM et al.",
+    "deposit": "same six authors"
+   }
+  ],
+  "note": "repository record only; no facts stated"
+ },
+ "fields": [],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

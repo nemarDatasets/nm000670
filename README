@@ -59,3 +59,13 @@ Raw data from fNIRS, BIOPAC and EEG recordings of the study "Systemic psychophys
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Caracuel, Manuel Muñoz (first author) (2020). RAW DATA "Systemic psychophysiological response to auditory stimuli". https://doi.org/10.6084/m9.figshare.12980765.v3
+- Association with this dataset: no-paper (data statement: figshare record of the raw fNIRS/BIOPAC/EEG data of 'Systemic psychophysiological response to auditory stimuli' (article not fetched) / deposit [...]; authors: Caracuel MM et al. / deposit same six authors).
+- Checked against this deposit at commit ea92027cbb5c (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.12980765.v3.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Disagrees (0): nothing.
