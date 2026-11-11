@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
+m6912eec30d689eb6	T4	yes	heuristic: MtSi1005-like centred isotropic fit to standard_1005 (scale 1.1061, RMS 11.69 mm; native 18.33 mm)	31	19.9393	17	38	152	76	32	34.09	11.69	montages/m6912eec30d689eb6_channels.tsv	sub-p030/nirs/sub-p030_task-unknown_nirs.snirf	ok
