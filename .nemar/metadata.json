@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)",
-  "description": "This dataset contains raw fNIRS recordings from 31 adult participants exposed to auditory stimuli, collected as part of a study of the systemic psychophysiological response to auditory stimulation. The original release also includes BIOPAC physiology and EEG recordings. This copy converts the fNIRS data (continuous-wave intensity at 760 and 850 nm) to BIDS-NIRS in SNIRF format, with about 19.9 hours of recording in total and more than 30,000 stimulus events.",
-  "methods_description": "fNIRS data were recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave intensity), alongside BIOPAC physiology and EEG. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "title": "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)",
+  "description": "This dataset contains fNIRS recordings from 31 participants exposed to auditory stimuli, converted to BIDS-NIRS (SNIRF) from a public figshare release. It includes raw continuous-wave intensity at 760 and 850 nm and stimulus event markers. The original release also contained simultaneous EEG and BIOPAC systemic physiological recordings, but these were not converted and are not part of this BIDS copy; they remain available from the source repository. The data support investigation of systemic psychophysiological responses to auditory stimulation.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm (raw CW intensity). The original release also contained simultaneous EEG and BIOPAC systemic physiological recordings, but these were not converted and are not part of this BIDS copy. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,15 +29,10 @@
       "term": "auditory stimulation"
     },
     {
+      "term": "systemic physiology"
+    },
+    {
       "term": "psychophysiology"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "BIDS-NIRS"
@@ -84,5 +79,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "888db14a588ab9274b0895c5181d85425772bc806dacbabb9b7d215fd287f0ad"
+  "source_hash": "b29496f01e6bc8a6a621f57bde062344bd6a0f695df58bc0728692f85c3050b1"
 }
