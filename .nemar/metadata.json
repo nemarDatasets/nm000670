@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)",
-  "description": "This dataset contains fNIRS recordings from 31 participants exposed to auditory stimuli, converted to BIDS-NIRS (SNIRF) from a public figshare release. It includes raw continuous-wave intensity at 760 and 850 nm and stimulus event markers. The original release also contained simultaneous EEG and BIOPAC systemic physiological recordings, but these were not converted and are not part of this BIDS copy; they remain available from the source repository. The data support investigation of systemic psychophysiological responses to auditory stimulation.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm (raw CW intensity). The original release also contained simultaneous EEG and BIOPAC systemic physiological recordings, but these were not converted and are not part of this BIDS copy. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping.",
+  "description": "Raw fNIRS, EEG and BIOPAC systemic physiological recordings from 31 participants exposed to auditory stimuli, originally released on figshare. This copy converts the fNIRS data (760 and 850 nm continuous-wave intensity, fNIR Devices) to BIDS-NIRS in SNIRF format, with about 30,000 stimulus events across roughly 20 hours of recording. The EEG and BIOPAC files remain available from the source repository.",
+  "methods_description": "Continuous-wave fNIRS was recorded with fNIR Devices at 760 and 850 nm, alongside EEG and BIOPAC systemic physiological recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,16 +26,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
       "term": "auditory stimulation"
     },
     {
-      "term": "systemic physiology"
+      "term": "systemic physiological response"
     },
     {
-      "term": "psychophysiology"
+      "term": "BIOPAC"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -79,5 +84,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "b29496f01e6bc8a6a621f57bde062344bd6a0f695df58bc0728692f85c3050b1"
+  "source_hash": "564937042387e20de45ccf8e9266392c637b8699c4badb3319c27cc10ab923fe"
 }
