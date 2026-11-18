@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)",
-  "description": "Raw fNIRS, EEG and BIOPAC systemic physiological recordings from 31 participants exposed to auditory stimuli, originally released on figshare. This copy converts the fNIRS data (760 and 850 nm continuous-wave intensity, fNIR Devices) to BIDS-NIRS in SNIRF format, with about 30,000 stimulus events across roughly 20 hours of recording. The EEG and BIOPAC files remain available from the source repository.",
-  "methods_description": "Continuous-wave fNIRS was recorded with fNIR Devices at 760 and 850 nm, alongside EEG and BIOPAC systemic physiological recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written as events.",
+  "description": "Raw fNIRS, EEG and systemic physiological (BIOPAC) recordings from 31 participants exposed to auditory stimuli, collected to study the systemic psychophysiological response to sound. This copy converts the fNIRS recordings (two wavelengths, 760 and 850 nm, continuous-wave intensity) to BIDS-NIRS in SNIRF format, with stimulus events retained. The original EEG and BIOPAC files remain available from the source repository.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave raw intensity), alongside simultaneous EEG and BIOPAC physiological recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "auditory stimulation"
     },
     {
-      "term": "systemic physiological response"
+      "term": "systemic physiology"
     },
     {
-      "term": "BIOPAC"
+      "term": "psychophysiology"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -84,5 +84,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "564937042387e20de45ccf8e9266392c637b8699c4badb3319c27cc10ab923fe"
+  "source_hash": "5b959a154479c40de22162ff3e4466e8b4807860efc60bd171eaad305f2f11a5"
 }
