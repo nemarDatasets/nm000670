@@ -29,5 +29,6 @@
       "URL": "https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.9"
 }
