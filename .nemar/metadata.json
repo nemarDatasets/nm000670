@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)",
-  "description": "Raw fNIRS, EEG and systemic physiological (BIOPAC) recordings from 31 participants exposed to auditory stimuli, collected to study the systemic psychophysiological response to sound. This copy converts the fNIRS recordings (two wavelengths, 760 and 850 nm, continuous-wave intensity) to BIDS-NIRS in SNIRF format, with stimulus events retained. The original EEG and BIOPAC files remain available from the source repository.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave raw intensity), alongside simultaneous EEG and BIOPAC physiological recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
+  "description": "Raw fNIRS recordings from 31 participants exposed to auditory stimuli, collected to study the systemic psychophysiological response to sound. The release also includes simultaneous EEG and BIOPAC physiological recordings. This copy converts the continuous-wave fNIRS data (760 and 850 nm) to BIDS-NIRS in SNIRF format, with stimulus events retained.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm as raw continuous-wave intensity, alongside EEG and BIOPAC physiological recordings. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,15 +32,15 @@
       "term": "auditory stimulation"
     },
     {
-      "term": "systemic physiology"
+      "term": "systemic physiological response"
     },
     {
       "term": "psychophysiology"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Auditory Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
   "related_identifiers": [
@@ -62,7 +62,7 @@
     {
       "identifier": "10.1113/ep089125",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,7 +82,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "5b959a154479c40de22162ff3e4466e8b4807860efc60bd171eaad305f2f11a5"
+  "source_hash": "c1a6b9566e00f8dca47028f7e1ed05c2c3b5559a10c9a22591c4050e26e4acfd"
 }
