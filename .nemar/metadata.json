@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 31 participants exposed to auditory stimuli, collected to study the systemic psychophysiological response to sound. The original release also contains simultaneous BIOPAC and EEG recordings. This copy converts the Homer .nirs files to BIDS-NIRS (SNIRF), using two wavelengths (760 and 850 nm) and continuous-wave intensity data.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at 760 and 850 nm as raw continuous-wave intensity, alongside BIOPAC and EEG recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and the output was checked against the source files.",
+  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
+  "description": "Raw fNIRS recordings from 31 participants in a study of the systemic psychophysiological response to auditory stimuli. The original release also includes simultaneous BIOPAC and EEG recordings. This copy converts the continuous-wave fNIRS data (760 and 850 nm) to BIDS-NIRS in SNIRF format, with stimulus events retained.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm) as raw continuous-wave intensity. BIOPAC and EEG data were recorded alongside it. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,17 +32,13 @@
       "term": "psychophysiology"
     },
     {
+      "term": "EEG"
+    },
+    {
+      "term": "BIOPAC"
+    },
+    {
       "term": "systemic response"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,7 +74,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -87,5 +82,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3aa751d9a9eeb8c29a7ddf6c97e95f90cdd39d272ca9ecdd2f983e523b3d38f1"
+  "source_hash": "c72f1f84ea1bd72c3ce7684c0946f628f31729e41e97a0c1da2c38b66322b4b5"
 }
