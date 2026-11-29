@@ -1,5 +1,5 @@
 {
-  "Name": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\" (fNIRS)",
+  "Name": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -31,7 +31,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "portal de ética investigaciones biomédicas de la Junta de Andalucía"
   ]
