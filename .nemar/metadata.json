@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "Raw fNIRS recordings from 31 participants in a study of the systemic psychophysiological response to auditory stimuli. The original release also includes simultaneous BIOPAC and EEG recordings. This copy converts the continuous-wave fNIRS data (760 and 850 nm) to BIDS-NIRS in SNIRF format, with stimulus events retained.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm) as raw continuous-wave intensity. BIOPAC and EEG data were recorded alongside it. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 31 participants exposed to auditory stimuli, collected as part of a study of the systemic psychophysiological response to sound. The original release also includes simultaneous BIOPAC physiological and EEG recordings. This copy converts the fNIRS data to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS data were recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave raw intensity), together with BIOPAC and EEG recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,9 @@
       "term": "BIOPAC"
     },
     {
-      "term": "systemic response"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "6.78 GB (36 files)"
+    "12.98 GB (39 files)"
   ],
   "formats": [
     ".json",
