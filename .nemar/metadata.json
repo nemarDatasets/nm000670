@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 31 participants exposed to auditory stimuli, collected as part of a study of the systemic psychophysiological response to sound. The original release also includes simultaneous BIOPAC physiological and EEG recordings. This copy converts the fNIRS data to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS data were recorded with an fNIR Devices system at 760 and 850 nm (continuous-wave raw intensity), together with BIOPAC and EEG recordings. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and stimulus onsets were written to events.tsv.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 31 participants exposed to auditory stimuli, collected alongside BIOPAC physiological and EEG recordings in a study of the systemic psychophysiological response to sound. This copy converts the fNIRS data from Homer .nirs files to BIDS-NIRS (SNIRF), with raw continuous-wave intensity at 760 and 850 nm. The data support multivariate analysis of the integrated central and peripheral response to auditory stimulation.",
+  "methods_description": "fNIRS was recorded with fNIR Devices hardware at 760 and 850 nm, giving raw continuous-wave intensity. BIOPAC and EEG data were recorded in parallel. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Event onsets were taken from the Homer stimulus matrix.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,6 +26,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "auditory stimulation"
     },
     {
@@ -36,11 +41,6 @@
     },
     {
       "term": "BIOPAC"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
