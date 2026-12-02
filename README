@@ -6,6 +6,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 Raw data from fNIRS, BIOPAC and EEG recordings of the study "Systemic psychophysiological response to auditory stimuli" are added for further or additional
 
+
+## Citation and contact
+
+Caracuel, Manuel Muñoz, Ruíz-Martínez, Francisco J., Domenico, Dalila Di, Muñoz, Vanesa, Brigadoi, Sabrina, Gómez, Carlos M.. "RAW DATA "Systemic psychophysiological response to auditory stimuli"". https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:12980765)
@@ -15,6 +20,17 @@ Raw data from fNIRS, BIOPAC and EEG recordings of the study "Systemic psychophys
 - Publication year: 2020
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper (confirmed): https://doi.org/10.1113/ep089125 (Multivariate analysis of the systemic response to auditory stimulation: An integrative approach)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: portal de ética investigaciones biomédicas de la Junta de Andalucía.
+
+
+## At a glance
+
+- 31 participant(s); 31 SNIRF recording(s); task(s): unknown; sampling 3.67647 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
