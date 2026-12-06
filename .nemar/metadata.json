@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "Multimodal recordings of the systemic psychophysiological response to auditory stimuli, comprising functional near-infrared spectroscopy (fNIRS), BIOPAC peripheral physiology and EEG from 31 participants. This release is a BIDS-NIRS (SNIRF) conversion of the public figshare deposit, containing raw continuous-wave intensity data at two wavelengths (760 and 850 nm). The data support multivariate analysis of integrated central and peripheral responses to auditory stimulation.",
-  "methods_description": "fNIRS data were recorded with an fNIR Devices system at 760 and 850 nm, with a sampling rate of about 3.68 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. EEG and BIOPAC recordings were acquired concurrently and remain in the source release.",
+  "description": "Multimodal recordings of systemic psychophysiological responses to auditory stimuli, comprising fNIRS, BIOPAC and EEG data from 31 participants. This deposit provides the fNIRS portion converted to BIDS-NIRS (SNIRF), with raw continuous-wave intensity at 760 and 850 nm. The data support further analysis of integrated central and peripheral responses to auditory stimulation.",
+  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm), with a sampling rate of about 3.68 Hz. Homer .nirs files were converted to SNIRF without filtering or resampling. Simultaneous BIOPAC and EEG recordings are available in the source release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "78a3fae92b155f248a4464afd58bda5a77f523bc0a127671b036c356adbe7e6a"
+  "source_hash": "13a8e0cade2d24819b7c2dbb1613d8bc1dd56601737320b5eecd421eadbccf49"
 }
