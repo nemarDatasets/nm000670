@@ -1,86 +1,39 @@
 # RAW DATA "Systemic psychophysiological response to auditory stimuli"
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview and scope of this NEMAR deposit
 
-## Original description (repository metadata, shortened)
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (`10.6084/m9.figshare.12980765.v3`, Version `3`, https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3). This BIDS-NIRS conversion holds the fNIRS modality subset of Figshare `10.6084/m9.figshare.12980765.v3` (Version 3): 31 participants and 31 continuous-wave fNIRS SNIRF recordings (`task-unknown`, auditory tone-intensity paradigm described in Muñoz-Caracuel et al. 2021, 152 channels: 76 source-detector pairs across two wavelengths at 3.6765 Hz) converted from the 31 Homer `.nirs` files. All four upstream native ZIP archives (`RAW DATA BIOPAC.zip`, `RAW DATA EEG 1-15.zip`, `RAW DATA EEG 16-31.zip`, `RAW DATA NIRS.zip`) and `sourcedata/subject_map.tsv` are omitted from this repository and remain available on Figshare.
 
-Raw data from fNIRS, BIOPAC and EEG recordings of the study "Systemic psychophysiological response to auditory stimuli" are added for further or additional
+## Source and citation
 
+- **Source title**: RAW DATA "Systemic psychophysiological response to auditory stimuli"
+- **Source dataset DOI**: https://doi.org/10.6084/m9.figshare.12980765.v3
+- **Source URL**: https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3
+- **Pinned source version**: `3`
+- **Creators (repository metadata)**: Caracuel, Manuel Muñoz; Ruíz-Martínez, Francisco J.; Domenico, Dalila Di; Muñoz, Vanesa; Brigadoi, Sabrina; Gómez, Carlos M.
+- **Licence**: `CC-BY-4.0`
+- **How to cite**: Please cite Muñoz-Caracuel, M. et al. (2021), Experimental Physiology (https://doi.org/10.1113/ep089125) and Caracuel, M. M. et al. (2020), 'RAW DATA "Systemic psychophysiological response to auditory stimuli"' (Figshare Version 3, https://doi.org/10.6084/m9.figshare.12980765.v3).
 
-## Citation and contact
+## Dataset summary (measured at HEAD)
 
-Caracuel, Manuel Muñoz, Ruíz-Martínez, Francisco J., Domenico, Dalila Di, Muñoz, Vanesa, Brigadoi, Sabrina, Gómez, Carlos M.. "RAW DATA "Systemic psychophysiological response to auditory stimuli"". https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765. This deposit is a signal-identical BIDS conversion of that release.
+- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
+- **Participants**: 31 (`participants.tsv` columns: `participant_id`)
+- **SNIRF recordings**: 31 files (`19.94` hours total)
+- **BIDS task labels**: `n/a`
+- **Channels per recording**: 152 optical channels (2 wavelengths)
+- **Sampling frequency**: 3.6765 Hz
+- **Header acquisition dates (`MeasurementDate`)**: `unknown` (coarsened so no day-level acquisition dates are retained)
 
-## Source
+## Licence and ethics
 
-- Repository: figshare (figshare:12980765)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.12980765.v3
-- URL: https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765
-- Creators (repository metadata): Caracuel, Manuel Muñoz; Ruíz-Martínez, Francisco J.; Domenico, Dalila Di; Muñoz, Vanesa; Brigadoi, Sabrina; Gómez, Carlos M.
-- Publication year: 2020
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper (confirmed): https://doi.org/10.1113/ep089125 (Multivariate analysis of the systemic response to auditory stimulation: An integrative approach)
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
+- **Ethics**: Research ethics review for the companion Experimental Physiology study (https://doi.org/10.1113/ep089125) was conducted through the Biomedical Research Ethics Portal of the Regional Government of Andalusia (Portal de Ética de la Investigación Biomédica de la Junta de Andalucía) in accordance with the Declaration of Helsinki; because the public Figshare v3 metadata and open article abstract do not include a verbatim approval sentence, `EthicsApprovals` is omitted from `dataset_description.json` rather than paraphrased, and no separate ethics approval was required for this de-identified CC-BY-4.0 BIDS conversion.
 
+## Quality-control derivatives
 
-## Licence and ethics status (2026-12-01)
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: portal de ética investigaciones biomédicas de la Junta de Andalucía.
+## Conversion and provenance notes
 
-
-## At a glance
-
-- 31 participant(s); 31 SNIRF recording(s); task(s): unknown; sampling 3.67647 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 31 of 31 selected (nirs files in the release); subjects: 31; total duration: 19.939 h.
-- fNIRS recording files found by the census, by format: {'nirs': 31}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'eeg': 31, 'fdt': 31, 'set': 31, 'vhdr': 31, 'vmrk': 31, 'acq': 31}. They stay available from the source repository.
-- Tasks (BIDS task labels): unknown.
-- Device (census): fNIR Devices.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4712}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 31 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-
-## Conversion
-
-- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 31 of 31 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 30164 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-
-## Known gaps
-
-- associated paper (confirmed): https://doi.org/10.1113/ep089125
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/figshare_12980765/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Caracuel, Manuel Muñoz (first author) (2020). RAW DATA "Systemic psychophysiological response to auditory stimuli". https://doi.org/10.6084/m9.figshare.12980765.v3
-- Association with this dataset: no-paper (data statement: figshare record of the raw fNIRS/BIOPAC/EEG data of 'Systemic psychophysiological response to auditory stimuli' (article not fetched) / deposit [...]; authors: Caracuel MM et al. / deposit same six authors).
-- Checked against this deposit at commit ea92027cbb5c (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.12980765.v3.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
+- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.

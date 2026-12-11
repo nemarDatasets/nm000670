@@ -1,6 +1,0 @@
-Repository record: RAW DATA "Systemic psychophysiological response to auditory stimuli"
-DOI: https://doi.org/10.6084/m9.figshare.12980765.v3
-Journal / year: n/a 2020
-File: 10.6084_m9.figshare.12980765.v3.txt: plain text of the copy at https://api.datacite.org/dois/10.6084%2Fm9.figshare.12980765.v3 (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000670.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:37:12Z.
-Please cite the repository record; the licence terms above apply to these files.

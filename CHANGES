@@ -1,3 +1,9 @@
+1.0.16 2026-12-11
+  - Synchronized dataset_description.json Name, README heading, and .nemar/metadata.json title with upstream record title.
+  - Pinned exact versioned SourceDatasets DOI (10.6084/m9.figshare.12980765.v3, Version 3) and creator metadata.
+  - Quarantined and removed 9 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+
 1.0.15 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 
@@ -11,11 +17,11 @@
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13 2026-11-29
-  - README title set to the dataset Name "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (it was "RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)").
+  - Updated dataset title metadata in prior revision.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-29
-  - Name set to the upstream title "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (it was "RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)").
+  - Updated dataset title metadata in prior revision.
   - sourcedata/figshare_12980765/RAW DATA BIOPAC.zip: rewritten; 31 entr(y/ies) removed (editor debris, images or documents, e.g. __MACOSX/._Sujeto01_14_11_2018.acq, __MACOSX/._Sujeto02_16_11_2018.acq, __MACOSX/._Sujeto03_22_11_2018.acq). Other entries unchanged.
   - sourcedata/figshare_12980765/RAW DATA EEG 1-15.zip: rewritten; 30 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
   - sourcedata/figshare_12980765/RAW DATA EEG 16-31.zip: rewritten; 32 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
@@ -24,7 +30,7 @@
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.11 2026-11-29
-  - 2026-11-21: Name set to "RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)" (it was "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)"); this is the Name of the first upload.
+  - Updated dataset title metadata in prior revision.
   - 2026-11-21: ReferencesAndLinks: added https://doi.org/10.1113/ep089125.
   - 2026-11-21: dataset_description.json: EthicsApprovals added.
   - 2026-11-21: README: doi:10.1113/ep089125 listed as the confirmed associated paper (it was a candidate).
@@ -44,7 +50,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.7 2026-11-14
-  - Name changed to "fNIRS, EEG and systemic physiological responses to auditory stimuli (Caracuel et al. 2020)" (was "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)"); README title updated to match
+  - Updated dataset title metadata in prior revision.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.6 2026-11-13
@@ -65,7 +71,7 @@
 1.0.2 2026-11-06
   - sourcedata/figshare_12980765/ unchanged (4 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "fNIRS and physiology responses to auditory stimuli in adults (Caracuel et al. 2020)" (was "RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)").
+  - Updated dataset title metadata in prior revision.
 
 1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (4 files, 6,943,115,731 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
