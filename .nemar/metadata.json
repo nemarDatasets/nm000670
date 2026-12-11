@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "Multimodal recordings of systemic psychophysiological responses to auditory stimuli, comprising fNIRS, BIOPAC and EEG data from 31 participants. This deposit provides the fNIRS portion converted to BIDS-NIRS (SNIRF), with raw continuous-wave intensity at 760 and 850 nm. The data support further analysis of integrated central and peripheral responses to auditory stimulation.",
-  "methods_description": "fNIRS was recorded with an fNIR Devices system at two wavelengths (760 and 850 nm), with a sampling rate of about 3.68 Hz. Homer .nirs files were converted to SNIRF without filtering or resampling. Simultaneous BIOPAC and EEG recordings are available in the source release.",
+  "description": "A BIDS-NIRS conversion of the fNIRS subset of a public figshare dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It contains continuous-wave fNIRS recordings (SNIRF) from 31 participants, 152 channels sampled at 3.6765 Hz, converted from Homer .nirs files. Companion EEG and BIOPAC data remain available in the upstream figshare deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths (152 channels) at 3.6765 Hz during an auditory tone-intensity paradigm. Homer .nirs files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,21 +26,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "auditory stimulation"
     },
     {
-      "term": "auditory stimulation"
+      "term": "tone intensity"
     },
     {
       "term": "psychophysiology"
     },
     {
-      "term": "BIOPAC"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -74,6 +72,7 @@
     "12.98 GB (39 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -81,8 +80,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "13a8e0cade2d24819b7c2dbb1613d8bc1dd56601737320b5eecd421eadbccf49"
+  "source_hash": "06ace52929df7068087ba03ac3aa461c2fd053b9b83e9c5b975a6b591b015f11"
 }
