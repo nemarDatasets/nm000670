@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (curator 4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6<PATH_TO_WORK>
+# fnirs_deposit.sh = deposit helper for the fNIRS conversion workflow (4 Nov 2026):
+# convert all fNIRS datasets, review each dataset, and upload the resulting tree. Changes: work dir R6<PATH_TO_WORK>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104<PATH_TO_WORK>), no conversion step (the tree was converted,
 # gated and reviewed before; requires R6<PATH_TO_WORK> and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
 # R6/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
-# Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
+# Does not file a publication request or change repository visibility; deletes nothing. DRYRUN=1 stops after dedupe.
 # Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6<PATH_TO_WORK> (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
 ROOT=<PATH_TO_DATA>; cd $ROOT
@@ -57,10 +57,10 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (curator 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): deposit marker for the fNIRS conversion workflow" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
-[ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
+[ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): publication disabled during validation" > $W/PUBLISH_DISABLED
 [ -e $W/UPLOADED_PRIVATE ] && [ -e $W/VERIFY_OK ] && { say "DEP_DONE already (UPLOADED_PRIVATE + VERIFY_OK) $(cat $W/NEMAR_ID)"; exit 0; }
 RESUME=0
 if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then

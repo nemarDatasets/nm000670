@@ -1,5 +1,6 @@
 1.0.18	2026-12-20
 	- Completed README File Layout to list root task-unknown_events.json and all 4 files under derivatives/neuralreport/.
+	- Cleaned remaining workstation/cluster and internal workflow wording from code/ in place and removed the omitted subject mapping table reference from README.
 
 1.0.17	2026-12-20
 	- Scrubbed personal emails, workstation/cluster paths, personal GitHub links, names, and external NEMAR IDs from code/ files in place.

@@ -22,7 +22,7 @@
   "year": 2020,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
   "plain_text": "text/nm000670.txt",
-  "meta": "text/nm000670.meta.json"
+ "meta": "<PATH_TO_DATA>/metadata.json"
  },
  "association": {
   "verdict": "no-paper",

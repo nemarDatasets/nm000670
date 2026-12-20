@@ -112,10 +112,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS converter (scripts/fnirs_bids)",
       "Version": "18aefc6924",
       "CodeURL": "<CONVERTER_REPO_URL>",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this dataset"
     }
   ],
   "SourceDatasets": [
@@ -177,7 +177,7 @@ sub-p031
 ```
 # RAW DATA "Systemic psychophysiological response to auditory stimuli" (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Curated copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 

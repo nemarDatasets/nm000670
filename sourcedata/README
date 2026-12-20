@@ -6,4 +6,4 @@
 - Creators (repository metadata): Caracuel, Manuel Muñoz; Ruíz-Martínez, Francisco J.; Domenico, Dalila Di; Muñoz, Vanesa; Brigadoi, Sabrina; Gómez, Carlos M.
 - Licence: CC-BY-4.0
 
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.
+Original upstream archives, non-BIDS native files, auxiliary documents, and other conversion-only materials are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.
