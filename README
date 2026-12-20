@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (`10.6084/m9.figshare.12980765.v3`, Version `3`, https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3). This BIDS-NIRS conversion holds the fNIRS modality subset of Figshare `10.6084/m9.figshare.12980765.v3` (Version 3): 31 participants and 31 continuous-wave fNIRS SNIRF recordings (`task-unknown`, auditory tone-intensity paradigm described in Muñoz-Caracuel et al. 2021, 152 channels: 76 source-detector pairs across two wavelengths at 3.6765 Hz) converted from the 31 Homer `.nirs` files. All four upstream native ZIP archives (`RAW DATA BIOPAC.zip`, `RAW DATA EEG 1-15.zip`, `RAW DATA EEG 16-31.zip`, `RAW DATA NIRS.zip`) are omitted from this repository and remain available on Figshare.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (`10.6084/m9.figshare.12980765.v3`, Version `3`, https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3). This BIDS-NIRS conversion holds the fNIRS modality subset of Figshare `10.6084/m9.figshare.12980765.v3` (Version 3): 31 participants and 31 continuous-wave fNIRS SNIRF recordings (`task-unknown`, auditory tone-intensity paradigm described in Muñoz-Caracuel et al. 2021, 152 channels: 76 source-detector pairs across two wavelengths at 3.68 Hz (3.67647 Hz)) converted from the 31 Homer `.nirs` files. All four upstream native ZIP archives (`RAW DATA BIOPAC.zip`, `RAW DATA EEG 1-15.zip`, `RAW DATA EEG 16-31.zip`, `RAW DATA NIRS.zip`) are omitted from this repository and remain available on Figshare.
 
 ## Source and citation
 
@@ -21,7 +21,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **SNIRF recordings**: 31 files (`19.94` hours total)
 - **BIDS task labels**: `unknown` (auditory tone-intensity paradigm)
 - **Channels per recording**: 152 optical channels (2 wavelengths)
-- **Sampling frequency**: 3.67647 Hz (3.6765 Hz)
+- **Sampling frequency**: 3.68 Hz (3.67647 Hz)
 - **Header acquisition dates (`MeasurementDate`)**: `unknown` (coarsened so no day-level acquisition dates are retained)
 
 ## Licence and ethics
@@ -40,7 +40,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## File Layout
 
-- `sub-p001/` through `sub-p031/` (31 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (152 optical channels per recording at 3.67647 Hz).
+- `sub-p001/` through `sub-p031/` (31 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (152 optical channels per recording at 3.68 Hz (3.67647 Hz)).
 - `sourcedata/`: `sourcedata/README` and `sourcedata/LICENCE-source.txt`.
 - `code/`: conversion and QC scripts (with local paths and personal contact details replaced by placeholders).
 - `derivatives/neuralreport/` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) and `derivatives/fnirs-montage/`: automated QC report and optode montage files.

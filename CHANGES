@@ -1,3 +1,6 @@
+1.0.19	2026-12-20
+	- Updated README sampling-rate documentation to state 3.68 Hz (3.67647 Hz).
+
 1.0.18	2026-12-20
 	- Completed README File Layout to list root task-unknown_events.json and all 4 files under derivatives/neuralreport/.
 	- Cleaned remaining workstation/cluster and internal workflow wording from code/ in place and removed the omitted subject mapping table reference from README.
