@@ -1,3 +1,6 @@
+1.0.18	2026-12-20
+	- Completed README File Layout to list root task-unknown_events.json and all 4 files under derivatives/neuralreport/.
+
 1.0.17	2026-12-20
 	- Scrubbed personal emails, workstation/cluster paths, personal GitHub links, names, and external NEMAR IDs from code/ files in place.
 	- Added EthicsApprovals citing the Regional Government of Andalusia ethics committee (doi:10.1113/ep089125), fixed README task label (unknown) and exact sampling frequency (3.67647 Hz), added File Layout section, simplified CHANGES removing absent file references and archived filenames, and wrote official CC-BY-4.0 LICENSE text.
