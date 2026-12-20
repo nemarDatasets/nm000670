@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It contains continuous-wave fNIRS recordings (152 channels, 3.6765 Hz) from 31 participants, converted from Homer .nirs files to SNIRF. The original release also included EEG and BIOPAC recordings, which are not part of this deposit.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths and a sampling rate of 3.6765 Hz while participants listened to an auditory tone-intensity paradigm. Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It includes 31 participants with continuous-wave fNIRS recordings in SNIRF format (152 channels, 3.6765 Hz) converted from Homer .nirs files. The dataset accompanies a study of the multivariate systemic response to auditory stimulation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths, sampled at 3.6765 Hz, during an auditory tone-intensity paradigm. Original Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "tone intensity"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "da96eecd25a2d2f389d1704bdaeabe0bc1fc1558138f16ef9ed7b1515a2f2176"
+  "source_hash": "0f844696040ca495bd977806bfb4e46a8b4d26faed6e7256b93473b968d37c0d"
 }
