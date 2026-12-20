@@ -19,15 +19,15 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
 - **Participants**: 31 (`participants.tsv` columns: `participant_id`)
 - **SNIRF recordings**: 31 files (`19.94` hours total)
-- **BIDS task labels**: `n/a`
+- **BIDS task labels**: `unknown` (auditory tone-intensity paradigm)
 - **Channels per recording**: 152 optical channels (2 wavelengths)
-- **Sampling frequency**: 3.6765 Hz
+- **Sampling frequency**: 3.67647 Hz (3.6765 Hz)
 - **Header acquisition dates (`MeasurementDate`)**: `unknown` (coarsened so no day-level acquisition dates are retained)
 
 ## Licence and ethics
 
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: Research ethics review for the companion Experimental Physiology study (https://doi.org/10.1113/ep089125) was conducted through the Biomedical Research Ethics Portal of the Regional Government of Andalusia (Portal de Ética de la Investigación Biomédica de la Junta de Andalucía) in accordance with the Declaration of Helsinki; because the public Figshare v3 metadata and open article abstract do not include a verbatim approval sentence, `EthicsApprovals` is omitted from `dataset_description.json` rather than paraphrased, and no separate ethics approval was required for this de-identified CC-BY-4.0 BIDS conversion.
+- **Ethics**: Research ethics review for the companion Experimental Physiology study (https://doi.org/10.1113/ep089125) was conducted through the Biomedical Research Ethics Portal of the Regional Government of Andalusia (Portal de Ética de la Investigación Biomédica de la Junta de Andalucía) in accordance with the Declaration of Helsinki; written informed consent was obtained from all participants (recorded in `dataset_description.json` `EthicsApprovals`).
 
 ## Quality-control derivatives
 
@@ -37,3 +37,11 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
 - All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
+
+## File Layout
+
+- `sub-p001/` through `sub-p031/` (31 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (152 optical channels per recording at 3.67647 Hz).
+- `sourcedata/`: `sourcedata/README` and `sourcedata/LICENCE-source.txt`.
+- `code/`: conversion and QC scripts (with local paths and personal contact details replaced by placeholders).
+- `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated QC report (`report.html`, `summary.json`) and optode montage files.
+- Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`.

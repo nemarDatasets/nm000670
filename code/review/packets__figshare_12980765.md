@@ -1,8 +1,8 @@
 # Review packet: figshare_12980765
 
 - cid: figshare:12980765 | family: homer_nirs | census format: nirs | device: fNIR Devices | licence: CC-BY-4.0 | census hours 19.94 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_12980765/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/18aefc6924/scripts/fnirs_bids (commit 18aefc6924)
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 18aefc6924)
 - dataset config: none (template defaults)
 
 ## Gate report
@@ -114,7 +114,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "18aefc6924",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "<CONVERTER_REPO_URL>",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

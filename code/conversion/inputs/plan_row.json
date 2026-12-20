@@ -13,6 +13,6 @@
  "size_gb": "6.94",
  "n_files": "4",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/12980765",
+ "local_path": "<PATH_TO_DATA>",
  "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\""
 }
