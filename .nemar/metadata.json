@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It includes 31 participants with continuous-wave fNIRS recordings in SNIRF format (152 channels, 3.6765 Hz) converted from Homer .nirs files. The dataset accompanies a study of the multivariate systemic response to auditory stimulation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths, sampled at 3.6765 Hz, during an auditory tone-intensity paradigm. Original Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of the fNIRS subset of a public dataset on the systemic psychophysiological response to auditory stimuli. It contains 31 participants with continuous-wave fNIRS recordings in SNIRF format (152 channels, 3.68 Hz) acquired during an auditory tone-intensity paradigm. The data support multivariate analysis of the systemic response to auditory stimulation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths, sampled at 3.68 Hz, during an auditory tone-intensity paradigm. Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,11 +26,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "auditory stimulation"
     },
     {
@@ -38,6 +33,12 @@
     },
     {
       "term": "tone intensity"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -84,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0f844696040ca495bd977806bfb4e46a8b4d26faed6e7256b93473b968d37c0d"
+  "source_hash": "b391de22ae95402a823b7d7abfae64afe714306dac1486d8fe5ce79a0af86603"
 }
