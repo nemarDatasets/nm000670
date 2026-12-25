@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: RAW DATA "Systemic psychophysiological response to auditory stimuli"
-- Source DOI: https://doi.org/10.6084/m9.figshare.12980765.v3 (Version `3`)
-- Source URL: https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3
-- Creators (repository metadata): Caracuel, Manuel Muñoz; Ruíz-Martínez, Francisco J.; Domenico, Dalila Di; Muñoz, Vanesa; Brigadoi, Sabrina; Gómez, Carlos M.
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and other conversion-only materials are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

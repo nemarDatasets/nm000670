@@ -1,5 +1,7 @@
 # RAW DATA "Systemic psychophysiological response to auditory stimuli"
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "RAW DATA "Systemic psychophysiological response to auditory stimuli"" (`10.6084/m9.figshare.12980765.v3`, Version `3`, https://figshare.com/articles/dataset/RAW_DATA_Systemic_psychophysiological_response_to_auditory_stimuli_/12980765/3). This BIDS-NIRS conversion holds the fNIRS modality subset of Figshare `10.6084/m9.figshare.12980765.v3` (Version 3): 31 participants and 31 continuous-wave fNIRS SNIRF recordings (`task-unknown`, auditory tone-intensity paradigm described in Muñoz-Caracuel et al. 2021, 152 channels: 76 source-detector pairs across two wavelengths at 3.68 Hz (3.67647 Hz)) converted from the 31 Homer `.nirs` files. All four upstream native ZIP archives (`RAW DATA BIOPAC.zip`, `RAW DATA EEG 1-15.zip`, `RAW DATA EEG 16-31.zip`, `RAW DATA NIRS.zip`) are omitted from this repository and remain available on Figshare.
