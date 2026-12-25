@@ -43,7 +43,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## File Layout
 
 - `sub-p001/` through `sub-p031/` (31 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (152 optical channels per recording at 3.68 Hz (3.67647 Hz)).
-- `sourcedata/`: `sourcedata/README` and `sourcedata/LICENCE-source.txt`.
+- `sourcedata/`: `upstream release metadata (sourcedata/ removed on 2026-12-25)` and `upstream source license (sourcedata/ removed on 2026-12-25)`.
 - `code/`: conversion and QC scripts (with local paths and personal contact details replaced by placeholders).
 - `derivatives/neuralreport/` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) and `derivatives/fnirs-montage/`: automated QC report and optode montage files.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `LICENSE`, and `README`.
