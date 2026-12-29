@@ -1,10 +1,11 @@
 1.0.19	2026-12-20
+  - README, participants.json and code/review/: wording on subject labels and source files (2026-12-28).
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Updated README sampling-rate documentation to state 3.68 Hz (3.67647 Hz).
 
 1.0.18	2026-12-20
 	- Completed README File Layout to list root task-unknown_events.json and all 4 files under derivatives/neuralreport/.
-	- Cleaned remaining workstation/cluster and internal workflow wording from code/ in place and removed the omitted subject mapping table reference from README.
+	- Cleaned remaining workstation/cluster and internal workflow wording from code/ in place.
 
 1.0.17	2026-12-20
 	- Scrubbed personal emails, workstation/cluster paths, personal GitHub links, names, and external NEMAR IDs from code/ files in place.
