@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It includes continuous-wave fNIRS recordings from 31 participants in SNIRF format, with 152 channels (76 source-detector pairs, two wavelengths) sampled at about 3.68 Hz. The data derive from the public Figshare release and accompany a study published in Experimental Physiology.",
-  "methods_description": "Continuous-wave fNIRS was recorded from 31 participants during an auditory tone-intensity paradigm, using 76 source-detector pairs at two wavelengths and a sampling rate of 3.67647 Hz. The original Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Written informed consent was obtained from all participants.",
+  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It contains 31 participants with continuous-wave fNIRS recordings in SNIRF format (152 channels, 76 source-detector pairs, two wavelengths, ~3.68 Hz). The data were converted from Homer .nirs files, and the EEG and BIOPAC archives from the original release are not included.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths, sampled at 3.67647 Hz, during an auditory tone-intensity paradigm. Original Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Written informed consent was obtained from all participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "auditory stimulation"
     },
     {
@@ -36,6 +33,12 @@
     },
     {
       "term": "psychophysiology"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -82,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4cc90dfe7098d88c3e00c69bab630de065f5d3b52ea25c36577e4a9f42271a05"
+  "source_hash": "515190dff5a48dadc5f0d34e81ba250931df2b86c5fbc3b1c7d2caca864c2b8e"
 }
