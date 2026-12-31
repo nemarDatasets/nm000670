@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW DATA \"Systemic psychophysiological response to auditory stimuli\"",
-  "description": "A BIDS-NIRS conversion of the fNIRS subset of a multimodal dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It contains 31 participants with continuous-wave fNIRS recordings in SNIRF format (152 channels, 76 source-detector pairs, two wavelengths, ~3.68 Hz). The data were converted from Homer .nirs files, and the EEG and BIOPAC archives from the original release are not included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 76 source-detector pairs at two wavelengths, sampled at 3.67647 Hz, during an auditory tone-intensity paradigm. Original Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Written informed consent was obtained from all participants.",
+  "description": "A BIDS-NIRS conversion of a public dataset on the systemic psychophysiological response to auditory stimuli of varying tone intensity. It contains continuous-wave fNIRS recordings (SNIRF) from 31 participants, with 152 optical channels sampled at about 3.68 Hz. The data were converted from Homer .nirs files without filtering or resampling, and the original EEG and BIOPAC archives remain on Figshare.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths with 76 source-detector pairs (152 channels) at 3.67647 Hz during an auditory tone-intensity paradigm. Homer .nirs files were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,6 +26,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "auditory stimulation"
     },
     {
@@ -35,13 +38,7 @@
       "term": "psychophysiology"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -72,7 +69,7 @@
     "nirs"
   ],
   "sizes": [
-    "12.98 GB (39 files)"
+    "321 MB (32 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "515190dff5a48dadc5f0d34e81ba250931df2b86c5fbc3b1c7d2caca864c2b8e"
+  "source_hash": "6ef5f7d4127e02cd8deccb435281dcd2a9e99715510ea988ae013d17c4325fbd"
 }
